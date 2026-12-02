@@ -47,3 +47,8 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
 - manifest sheikh entries: `src` may contain 'x'; `new:true` marks sheikhs added from outside the original census.
 - REMOVED.json lists non-religious items removed from faqieh data (3 items).
 - Known: unmatched duplicates between faqieh and SoundCloud remain when titles differ.
+
+## Update 3 (2026-12-02, night)
+- 12 YouTube-only sheikhs added (ids `yt_<key>`, manifest `src:['yt']`, `new:true`, extra field `yt_channel` = channel id): عبدالله كامل، محمد الحسن الددو، وديع اليمني، محمد رسلان، محمود المصري، فراج الصهيبي، منير قمنطر، محمد مزيان، أبو عبد الرحمن المتوكل، زين خير الله، مصطفى الهلالي، محمود الحسنات. Only official channels (channel title says official) with >=100K subscribers. Series: one per YouTube playlist (g='yt', first-playlist-wins) + one "مواد غير مصنّفة" series. Episode tuple [n,title,sec,'',["y:<videoId>"]]. NO audio-sized source: show the 'YouTube only' badge; playback only through the optional extractor. The `hours` of وديع اليمني (18,712) is inflated by multi-day live streams.
+- أحمد العزب (x6e81d4) and أحمد العربي (fq164) got extra g='yt' series from their official channels (UCAhQ6OE0QwGmoIKdQFwTn2w; UCF3kYy_SVFZVj5-YbFriKpQ, UCoGV-Z35zpBM-FRLTX0Ydhg, and a fan re-upload channel UCDfzin0AxCnf1-GNXtklaUw).
+- Counts: manifest now 348 sheikhs.

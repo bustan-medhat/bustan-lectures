@@ -61,3 +61,12 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
 - New accounts: hassan 854 tracks (account: الشيخ الدكتور محمد حسان), arifi 29, qarni 128, shaarawy 134 + 1198 (the second account filtered to drop 50 tracks whose titles name other reciters), x6e81d4 7.
 - Rejected, not merged: the account named الشيخ كشك (1118 tracks, mostly الحصري / بدر التركي recitations, only 26 mention كشك); the accounts named مريم الشعراوي (a different person, a reciter); generic Mohamed Hassan accounts.
 - Items after the pass: fq25 6,072 / fq149 3,121 / x6e81d4 2,013 / fq15 6,128 / hassan 14,567 / arifi 10,604 / qarni 7,409 / shaarawy 22,587 / kishk 11,217 (unchanged).
+
+## Update 5 (2026-12-03, 00:40)
+- Same YouTube title-match pipeline applied to 6 more sheikhs (the user's «وغيرهم»): محمد صالح المنجد (munajjid), أبو إسحاق الحويني (howeny), أحمد النقيب (fq129), أحمد جلال (fq118), مصطفى حسني (nw_hosny), ياسر ممدوح (nw_yasser).
+- Counts: munajjid 24,073 to 24,448 (+375, 4 series); howeny 12,207 to 13,289 (+1,082, 3 series); fq129 11,369 to 11,446 (+77, 3); fq118 4,840 to 5,258 (+418, 5); nw_hosny 1,117 to 3,010 (+1,893, 4); nw_yasser 753 to 814 (+61, 3).
+- Two filters added for these passes, and they should be used on every later pass:
+  1. Non-Arabic titles are dropped (no Arabic character in the title). They are mostly machine-translated dubs of the same lecture (e.g. Soul Media's English uploads of مصطفى حسني). Dropped: 33 for fq118, 297 for nw_hosny, 21 for nw_yasser.
+  2. Title dedupe against the sheikh's existing episodes, on a normalized 40-character stem (diacritics and punctuation removed, lowercased). This catches duplicates that videoId dedupe cannot see when the existing copy came from RSS or archive.org with no y: ref.
+- Channels whose upload list exceeds 9,000 videos are skipped rather than fetched (their content normally already arrives through faqieh): the official channels of المنجد (10,263), الحويني was 4,538 and fully covered (3,851 title matches, 0 new), النقيب (9,780), أحمد جلال (4,276, 3,525 matches, only 8 new), مصطفى حسني (11,743), قناة الرحمة and قناة الندى (20,000+).
+- Measured title-duplication of the YouTube additions against each sheikh's existing episodes (all 11 sheikhs of the two passes): 0 to 3 percent, except كشك at 10 percent (600 of 6,106). No bulk duplication was found.

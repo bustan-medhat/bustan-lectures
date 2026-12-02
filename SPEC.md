@@ -70,3 +70,11 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
   2. Title dedupe against the sheikh's existing episodes, on a normalized 40-character stem (diacritics and punctuation removed, lowercased). This catches duplicates that videoId dedupe cannot see when the existing copy came from RSS or archive.org with no y: ref.
 - Channels whose upload list exceeds 9,000 videos are skipped rather than fetched (their content normally already arrives through faqieh): the official channels of المنجد (10,263), الحويني was 4,538 and fully covered (3,851 title matches, 0 new), النقيب (9,780), أحمد جلال (4,276, 3,525 matches, only 8 new), مصطفى حسني (11,743), قناة الرحمة and قناة الندى (20,000+).
 - Measured title-duplication of the YouTube additions against each sheikh's existing episodes (all 11 sheikhs of the two passes): 0 to 3 percent, except كشك at 10 percent (600 of 6,106). No bulk duplication was found.
+
+## Update 6 (2026-12-03, 00:40): rollback of the non-scoped passes
+- The user restricted the YouTube/SoundCloud expansion to six sheikhs only: سمير مصطفى (fq25), أمجد سمير (fq149), أحمد العزب (x6e81d4), أحمد العربي (fq164), محمد الغليظ (fq15), أيمن عبد الرحيم (nw_ayman).
+- Every series added today for any other sheikh was removed by restoring that sheikh's files to their state before the pass: محمد حسان, محمد العريفي, عائض القرني, الشعراوي, كشك, المنجد, الحويني, أحمد النقيب, أحمد جلال, مصطفى حسني, ياسر ممدوح. 33,766 items removed in total. The 12 YouTube-only sheikhs (yt_*) are unchanged.
+- Their pre-removal state is still in git history (commit d2eb394); the rollback commit is af02e44.
+- Index now: 348 sheikhs / 838,156 items.
+- Update 4 and Update 5 describe methods and measurements from those passes; their per-sheikh counts no longer apply except for the six.
+- أحمد العربي (fq164) gained one SoundCloud series (xs_sc_arabi, 15 items: فاهم podcast episodes, khutbas, other podcast appearances), filtered to drop recitations, a music track and duplicates.

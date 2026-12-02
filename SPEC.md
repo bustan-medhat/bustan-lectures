@@ -39,3 +39,11 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
 - New series g values: 'yt' = YouTube-only series, episode tuple [n,title,sec,'',["y:<videoId>"]] (no audio-sized source); 'sc' = SoundCloud, tuple [n,title,sec,date,["s:<permalink>"]] (resolve a stream through the SoundCloud API; fragile, optional).
 - g='rss' may have base '' and then the 5th tuple field is a full enclosure URL (direct audio).
 - Yasser's SoundCloud RSS feed is empty; tracks (132) came from the SoundCloud public API.
+
+## Update 2 (2026-12-02, late)
+- Series field `grp` (optional, fq series only): normalized title stem shared by >=2 series of the same sheikh (seasons of one programme, e.g. "فضفضة الأحد" per year). UI: group series with equal `grp` under one course heading, ordered by series title. Year buckets "fqy<id>_<year>" share grp "مواد غير مصنّفة". 1,813 series have grp.
+- Series g='x' = extra direct-audio series merged from SoundCloud / RSS (src 'soundcloud' or 'rss'). Episode tuple [n,title,sec,date,[ref]] where ref is "s:<soundcloud permalink url>" (resolve via SoundCloud API; unofficial, usually HLS aac) or "u:<direct audio url>" (RSS enclosure; plain HTTP GET, Range ok).
+- fq episodes may now carry "s:"/"u:" refs placed BEFORE "f:" and "y:" (matched duplicates by title+duration). Priority: u: > s: > f: > y:.
+- manifest sheikh entries: `src` may contain 'x'; `new:true` marks sheikhs added from outside the original census.
+- REMOVED.json lists non-religious items removed from faqieh data (3 items).
+- Known: unmatched duplicates between faqieh and SoundCloud remain when titles differ.

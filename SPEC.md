@@ -53,3 +53,11 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
 - أحمد العزب (x6e81d4) and أحمد العربي (fq164) got extra g='yt' series from their official channels (UCAhQ6OE0QwGmoIKdQFwTn2w; UCF3kYy_SVFZVj5-YbFriKpQ, UCoGV-Z35zpBM-FRLTX0Ydhg, and a fan re-upload channel UCDfzin0AxCnf1-GNXtklaUw).
 - Counts: manifest now 348 sheikhs.
 - Update 3b: optional internal series field `ev` (evidence level, NOT for display: 'title-match' = YouTube items kept only because the title contains the sheikh's name; 'name' = SoundCloud account name match). The UI must not show official/unofficial labels. nw_ayman got YouTube series from other channels carrying his lectures plus 3 SoundCloud accounts (g='sc', refs "s:<permalink>").
+
+## Update 4 (2026-12-03, 00:20)
+- SoundCloud pass for the 9 sheikhs of the YouTube pipeline: سمير مصطفى (fq25), أمجد سمير (fq149), أحمد العزب (x6e81d4), محمد الغليظ (fq15), محمد حسان (hassan), محمد العريفي (arifi), عائض القرني (qarni), الشعراوي (shaarawy), عبد الحميد كشك (kishk).
+- All SoundCloud series now use g='x' with the episode tuple [n,title,sec,date,["s:<permalink>"]]; the earlier g='sc' code used for nw_ayman is retired and rewritten to 'x'. Series field ev='name' means matched by account name only (never displayed).
+- Top-ups on already-merged accounts, deduped by permalink: fq25 848 to 1089 tracks, fq149 961 to 1058, fq15 922 to 1997.
+- New accounts: hassan 854 tracks (account: الشيخ الدكتور محمد حسان), arifi 29, qarni 128, shaarawy 134 + 1198 (the second account filtered to drop 50 tracks whose titles name other reciters), x6e81d4 7.
+- Rejected, not merged: the account named الشيخ كشك (1118 tracks, mostly الحصري / بدر التركي recitations, only 26 mention كشك); the accounts named مريم الشعراوي (a different person, a reciter); generic Mohamed Hassan accounts.
+- Items after the pass: fq25 6,072 / fq149 3,121 / x6e81d4 2,013 / fq15 6,128 / hassan 14,567 / arifi 10,604 / qarni 7,409 / shaarawy 22,587 / kishk 11,217 (unchanged).

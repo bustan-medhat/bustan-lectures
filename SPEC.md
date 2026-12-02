@@ -78,3 +78,9 @@ recent.json + manifest.ver per sheikh tell the app what changed: re-download she
 - Index now: 348 sheikhs / 838,156 items.
 - Update 4 and Update 5 describe methods and measurements from those passes; their per-sheikh counts no longer apply except for the six.
 - أحمد العربي (fq164) gained one SoundCloud series (xs_sc_arabi, 15 items: فاهم podcast episodes, khutbas, other podcast appearances), filtered to drop recitations, a music track and duplicates.
+
+## Update 7 (2026-12-03, 01:20): non-Arabic titles removed from the six
+- The user asked to drop the non-Arabic-titled items added for the six sheikhs. 527 items removed, only inside series carrying the internal `ev` field (the series added by the YouTube/SoundCloud passes): سمير مصطفى 2, أمجد سمير 477, أحمد العزب 5, محمد الغليظ 1, أحمد العربي 0, أيمن عبد الرحيم 42.
+- Counts after: fq25 6,070 / fq149 2,644 / x6e81d4 2,008 / fq15 6,127 / fq164 775 / nw_ayman 1,255. Index: 348 sheikhs / 837,629 items.
+- Episode numbering inside the affected series was renumbered 1..n; series `n`, `sec` and the manifest `hours` were recomputed. Nothing outside the six was touched.
+- The pre-filter state is in git (commit c1bcdb3) and in the tarball the task agent kept; the filter commit is the one that follows.

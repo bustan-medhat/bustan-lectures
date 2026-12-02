@@ -1,1 +1,1 @@
-{"yt":{"on":false,"min_app":63,"retries":3,"timeout_ms":20000}}
+{"yt":{"on":true,"min_app":63,"retries":3,"timeout_ms":20000}}
